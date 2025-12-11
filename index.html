@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-columns: 160px 260px 150px 150px;
+        grid-template-rows: repeat(4, 150px);
+        gap:20px;
+      }
+      .flexbox {
+        display: flex;
+        flex-direction: column;
+        background-color: orange;
+        grid-row: span 3;
+        flex: 1;
+      }
+      .flex-one {
+        background-color: cyan;
+        flex: 3;
+        margin:8px;
+      }
+      .flex-two {
+        background-color: cyan;
+        flex: 3;
+        margin:8px;
+      }
+      .flex-three {
+        background-color:cyan;
+        flex: 1;
+        margin: 8px;
+      }
+      .flexbox-two {
+        display: flex;
+        background-color: indigo;
+        grid-column: span 2;
+        flex-direction: row;
+        flex: 1;
+      }
+      .flex-four {
+        background-color: gold;
+        flex: 0.5;
+        margin: 8px;
+      }
+      .flex-five {
+        background-color: gold;
+        flex: 1;
+        margin: 8px;
+      }
+      .flex-six {
+        background-color: gold;
+        flex: 2;
+        margin: 8px;
+      }
+      .box-one {
+        background-color: green;
+        grid-column: span 2;
+      }
+      .box-two {
+        background-color: gray;
+        display: grid;
+        grid-template-columns: 70px 70px;
+        grid-template-rows: 70px 70px
+      }
+      .item-one { 
+        background-color:aqua;
+        margin: 8px;
+      }
+      .item-two {
+        background-color: aqua;
+        margin: 8px;
+      }
+      .item-three {
+        background-color: aqua;
+        margin: 8px;
+      }
+      .item-four {
+        background-color: aqua;
+        margin: 8px;
+      }
+      .box-three {
+        background-color: magenta;
+      }
+      .box-four {
+        background-color: red;
+      }
+      .box-five {
+        background-color: yellow;
+        grid-row: span 3;
+      }
+      .box-six {
+        background-color: skyblue;
+        grid-column span 2;
+      }
+      .box-seven {
+        background-color: purple;
+      }
+    </style>
+</head>
+<body>
+  <div class="grid-container">
+   <div class="flex-box"></div>
+      <div class="flex-one"></div>
+       <div class="flex-two"></div>
+         <div class="flex-three"></div>
+  </div>
+    <div class="box-one">
+    </div>
+    
+    <div class="box-two">
+      <div class="item-one"></div>
+      <div class="item-two"></div>
+      <div class="item-three"></div>
+      <div class="item-four"></div>
+      </div>
+       
+       <div class="box-three"></div>
+       <div class="box-four"></div>
+       <div class="box-five"></div>
+       
+       <div class="flexbox-two"></div>
+         <div class="flex-four"></div>
+         <div class="flex-five"></div>
+         <div class="flex-six">
+         </div>
+    
+         <div class="box-six"></div>
+         <div class="box-seven"></div>
+        
+         
+</body>
+</html>
+ 
